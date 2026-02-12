@@ -98,8 +98,4 @@ everything organized in one object.
 
 ---
 
-### 💾 Model Saving
-
-The complete trained pipeline (including preprocessing steps and model)
-was saved using:
 
